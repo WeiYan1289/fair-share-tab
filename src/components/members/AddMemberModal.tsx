@@ -73,7 +73,7 @@ export function AddMemberModal({ scope, onClose, onAdded }: AddMemberModalProps)
 
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center">
-      <div className="absolute inset-0 bg-ink/35" onClick={onClose} />
+      <div className="absolute inset-0 bg-ink/35 pointer-events-none lg:pointer-events-auto" onClick={onClose} />
       <div className="relative w-full max-w-[400px] rounded-t-xl bg-white p-7 shadow-[0_30px_60px_-20px_rgba(19,46,40,0.35)] sm:rounded-lg dark:bg-dark-card">
         <h2 className="num mb-4.5 text-xl text-ink sm:text-[22px] dark:text-dark-text">
           Add a member

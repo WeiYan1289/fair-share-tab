@@ -115,7 +115,7 @@ export function WorkspaceSettleModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center">
-      <div className="absolute inset-0 bg-ink/35" onClick={onClose} />
+      <div className="absolute inset-0 bg-ink/35 pointer-events-none lg:pointer-events-auto" onClick={onClose} />
       <div className="relative max-h-[90vh] w-full max-w-[460px] overflow-auto rounded-t-xl bg-white p-6 shadow-[0_30px_60px_-20px_rgba(19,46,40,0.35)] sm:rounded-lg dark:bg-dark-card">
         <h2 className="num mb-1 text-[20px] text-ink dark:text-dark-text">Settle up · {currency}</h2>
 

@@ -36,7 +36,7 @@ export function AddBillModal({
 }) {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-      <div className="absolute inset-0 bg-ink/35" onClick={onClose} />
+      <div className="absolute inset-0 bg-ink/35 pointer-events-none lg:pointer-events-auto" onClick={onClose} />
       <div className="relative flex max-h-[90vh] w-full max-w-[580px] flex-col overflow-hidden rounded-lg bg-white shadow-[0_24px_48px_-16px_rgba(19,46,40,0.28)] dark:bg-dark-card">
         <div className="flex items-center justify-between px-6 pt-5 pb-3">
           <h2 className="num text-xl text-ink dark:text-dark-text">Add a bill</h2>

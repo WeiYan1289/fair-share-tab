@@ -51,7 +51,7 @@ export function DeactivateConfirmModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-      <div className="absolute inset-0 bg-ink/35" onClick={onClose} />
+      <div className="absolute inset-0 bg-ink/35 pointer-events-none lg:pointer-events-auto" onClick={onClose} />
       <div className="relative w-full max-w-[400px] rounded-lg bg-white p-7 shadow-[0_30px_60px_-20px_rgba(19,46,40,0.35)] dark:bg-dark-card">
         <h2 className="num mb-2.5 text-[21px] text-ink dark:text-dark-text">
           Deactivate {memberName}?

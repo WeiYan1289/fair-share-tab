@@ -37,3 +37,19 @@ body {
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.01em;
 }
+
+/* iOS Safari zooms the whole page when a focused form control has a computed
+   font-size below 16px. Our inputs use text-sm (14px), so focusing one (e.g.
+   the event-name field) zoomed the viewport -- and once zoomed, react-aria
+   popovers like the currency dropdown rendered misaligned. Holding controls at
+   16px on narrow screens suppresses that auto-zoom while leaving pinch-zoom
+   intact (disabling it is an accessibility regression we avoid). This rule is
+   unlayered, so it overrides Tailwind's layered text-sm without !important;
+   desktop keeps the 14px design untouched. */
+@media (max-width: 1023px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}

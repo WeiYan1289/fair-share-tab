@@ -112,7 +112,7 @@ export function CreateGroupModal({ onClose, asMember = false }: CreateGroupModal
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
-      <div className="absolute inset-0 bg-ink/35" onClick={onClose} />
+      <div className="absolute inset-0 bg-ink/35 pointer-events-none lg:pointer-events-auto" onClick={onClose} />
       <div className="relative w-full max-w-[400px] rounded-lg bg-white p-7 shadow-[0_24px_48px_-16px_rgba(19,46,40,0.28)] dark:bg-dark-card">
         <h2 className="num mb-4 text-xl text-ink dark:text-dark-text">Create a new group</h2>
 
